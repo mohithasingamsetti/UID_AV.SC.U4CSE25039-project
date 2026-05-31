@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Nykaa Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            Free Shipping on Orders Above ₹499 | Use Code: NYKAA20 for 20% Off
+        </div>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nykaa</a>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more...">
+            </div>
+            <div class="nav-links">
+                <a href="products.html">Products</a>
+                <a href="login.html" id="loginLink">Login</a>
+                <a href="register.html" id="registerLink">Register</a>
+                <a href="#" id="logoutLink" onclick="logoutUser()" style="display: none;">Logout</a>
+                <a href="cart.html" class="cart-icon">
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- FAQ Content -->
+    <div class="checkout-container">
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="checkout-form">
+            <h3>Orders & Shipping</h3>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How long does delivery take?</h4>
+                <p style="line-height: 1.6;">Standard delivery takes 3-5 business days for metro cities and 5-7 business days for other locations. Express delivery is available in select cities.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Is shipping free?</h4>
+                <p style="line-height: 1.6;">Yes! We offer free shipping on orders above ₹499. For orders below ₹499, a nominal shipping charge of ₹50 applies.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How can I track my order?</h4>
+                <p style="line-height: 1.6;">Once your order is shipped, you'll receive an email with tracking details. You can also track your order from your account dashboard.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Can I cancel my order?</h4>
+                <p style="line-height: 1.6;">Yes, you can cancel your order within 24 hours of placing it. After that, cancellation depends on the order status.</p>
+            </div>
+            
+            <h3>Returns & Refunds</h3>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">What is your return policy?</h4>
+                <p style="line-height: 1.6;">We accept returns within 15 days of delivery for most products. The product must be unused and in its original packaging.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How do I initiate a return?</h4>
+                <p style="line-height: 1.6;">Go to your order history, select the order you want to return, and click on "Return Item". Follow the instructions to complete the return process.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">When will I receive my refund?</h4>
+                <p style="line-height: 1.6;">Refunds are processed within 7-10 business days after we receive the returned item. The amount will be credited to your original payment method.</p>
+            </div>
+            
+            <h3>Payments</h3>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">What payment methods do you accept?</h4>
+                <p style="line-height: 1.6;">We accept all major credit/debit cards, UPI, net banking, wallets (Paytm, PhonePe), and Cash on Delivery (COD).</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Is it safe to use my credit card on your site?</h4>
+                <p style="line-height: 1.6;">Absolutely! We use industry-standard encryption and security measures to protect your payment information.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">What if my payment fails?</h4>
+                <p style="line-height: 1.6;">If your payment fails, the amount will be refunded to your account within 5-7 business days. You can try placing the order again.</p>
+            </div>
+            
+            <h3>Account & Security</h3>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Do I need to create an account to shop?</h4>
+                <p style="line-height: 1.6;">No, you can shop as a guest. However, creating an account gives you access to order history, faster checkout, and exclusive offers.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How do I reset my password?</h4>
+                <p style="line-height: 1.6;">Click on "Forgot Password" on the login page, enter your email, and we'll send you a link to reset your password.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How can I update my account information?</h4>
+                <p style="line-height: 1.6;">Log in to your account, go to "My Account" section, and you can update your profile, address, and preferences.</p>
+            </div>
+            
+            <h3>Products</h3>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Are your products authentic?</h4>
+                <p style="line-height: 1.6;">Yes! We source all our products directly from brands or authorized distributors. Every product is 100% authentic.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">How can I find the right product for me?</h4>
+                <p style="line-height: 1.6;">Use our search and filter options to find products by category, brand, price, and more. You can also read product descriptions and customer reviews.</p>
+            </div>
+            
+            <div style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Do you offer samples?</h4>
+                <p style="line-height: 1.6;">Yes, we offer free samples with certain orders. Check our promotions page for current sample offers.</p>
+            </div>
+            
+            <h3>Still Have Questions?</h3>
+            <p style="line-height: 1.6;">
+                Can't find the answer you're looking for? Our customer support team is here to help. 
+                <a href="contact.html" style="color: #fc2779;">Contact Us</a> or visit our 
+                <a href="help.html" style="color: #fc2779;">Help Center</a>.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Nykaa</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="help.html">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policy</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Nykaa Clone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

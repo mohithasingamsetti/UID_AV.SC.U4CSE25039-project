@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nykaa Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            Free Shipping on Orders Above ₹499 | Use Code: NYKAA20 for 20% Off
+        </div>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nykaa</a>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more...">
+            </div>
+            <div class="nav-links">
+                <a href="products.html">Products</a>
+                <a href="login.html" id="loginLink">Login</a>
+                <a href="register.html" id="registerLink">Register</a>
+                <a href="#" id="logoutLink" onclick="logoutUser()" style="display: none;">Logout</a>
+                <a href="cart.html" class="cart-icon">
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Content -->
+    <div class="checkout-container">
+        <h2>Contact Us</h2>
+        
+        <div class="checkout-form">
+            <h3>Get in Touch</h3>
+            <p style="margin-bottom: 20px; line-height: 1.6;">
+                We'd love to hear from you! Whether you have a question about products, orders, or just want to say hello, our team is here to help.
+            </p>
+            
+            <h3>Contact Information</h3>
+            <div style="margin-bottom: 20px; padding: 20px; background-color: #f9f9f9; border-radius: 5px;">
+                <p style="margin-bottom: 10px;">
+                    <strong>Customer Care:</strong><br>
+                    Email: support@nykaa.com<br>
+                    Phone: +91 22 1234 5678<br>
+                    Available: 9 AM - 9 PM, 7 days a week
+                </p>
+                <p style="margin-bottom: 10px;">
+                    <strong>Corporate Office:</strong><br>
+                    Email: corporate@nykaa.com<br>
+                    Phone: +91 22 8765 4321<br>
+                    Address: Nykaa Headquarters, Mumbai, India
+                </p>
+                <p>
+                    <strong>Press & Media:</strong><br>
+                    Email: press@nykaa.com<br>
+                    Phone: +91 22 1111 2222
+                </p>
+            </div>
+            
+            <h3>Send Us a Message</h3>
+            <form id="contactForm" style="margin-bottom: 20px;">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 14px;"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            
+            <h3>Other Ways to Connect</h3>
+            <div style="margin-bottom: 20px;">
+                <p style="margin-bottom: 10px;"><strong>Social Media:</strong></p>
+                <ul style="line-height: 1.8;">
+                    <li><a href="#" style="color: #fc2779;">Facebook</a></li>
+                    <li><a href="#" style="color: #fc2779;">Instagram</a></li>
+                    <li><a href="#" style="color: #fc2779;">Twitter</a></li>
+                    <li><a href="#" style="color: #fc2779;">YouTube</a></li>
+                </ul>
+            </div>
+            
+            <div style="margin-bottom: 20px;">
+                <p style="margin-bottom: 10px;"><strong>Live Chat:</strong></p>
+                <p>Chat with our customer support team directly on our website. Available 9 AM - 9 PM.</p>
+            </div>
+            
+            <h3>Office Location</h3>
+            <div style="padding: 20px; background-color: #f9f9f9; border-radius: 5px;">
+                <p style="margin-bottom: 10px;">
+                    <strong>Nykaa Headquarters</strong><br>
+                    123 Beauty Street, Andheri East<br>
+                    Mumbai, Maharashtra 400069<br>
+                    India
+                </p>
+                <p>
+                    <strong>Business Hours:</strong><br>
+                    Monday - Friday: 9 AM - 6 PM<br>
+                    Saturday: 10 AM - 4 PM<br>
+                    Sunday: Closed
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Nykaa</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="help.html">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policy</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Nykaa Clone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

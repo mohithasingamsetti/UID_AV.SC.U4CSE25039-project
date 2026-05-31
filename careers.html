@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Nykaa Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            Free Shipping on Orders Above ₹499 | Use Code: NYKAA20 for 20% Off
+        </div>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nykaa</a>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more...">
+            </div>
+            <div class="nav-links">
+                <a href="products.html">Products</a>
+                <a href="login.html" id="loginLink">Login</a>
+                <a href="register.html" id="registerLink">Register</a>
+                <a href="#" id="logoutLink" onclick="logoutUser()" style="display: none;">Logout</a>
+                <a href="cart.html" class="cart-icon">
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Careers Content -->
+    <div class="checkout-container">
+        <h2>Careers at Nykaa</h2>
+        
+        <div class="checkout-form">
+            <h3>Join Our Team</h3>
+            <p style="margin-bottom: 20px; line-height: 1.6;">
+                At Nykaa, we're always looking for talented individuals who are passionate about beauty, technology, and customer service. Join us in our mission to make beauty accessible to everyone.
+            </p>
+            
+            <h3>Why Work With Us?</h3>
+            <ul style="margin-bottom: 20px; line-height: 1.8;">
+                <li>Work with a passionate and innovative team</li>
+                <li>Competitive salary and benefits package</li>
+                <li>Opportunities for growth and learning</li>
+                <li>Flexible work environment</li>
+                <li>Employee discounts on all products</li>
+                <li>Health and wellness programs</li>
+            </ul>
+            
+            <h3>Open Positions</h3>
+            
+            <div style="margin-bottom: 15px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Software Engineer - Frontend</h4>
+                <p style="margin-bottom: 10px; color: #666;">Location: Mumbai | Experience: 2-4 years</p>
+                <p style="margin-bottom: 10px;">We're looking for a skilled frontend developer to help build beautiful and responsive web interfaces for our e-commerce platform.</p>
+                <button style="padding: 8px 16px; background-color: #fc2779; color: white; border: none; border-radius: 5px; cursor: pointer;">Apply Now</button>
+            </div>
+            
+            <div style="margin-bottom: 15px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Product Manager</h4>
+                <p style="margin-bottom: 10px; color: #666;">Location: Bangalore | Experience: 3-5 years</p>
+                <p style="margin-bottom: 10px;">Lead product development initiatives and work closely with cross-functional teams to deliver amazing customer experiences.</p>
+                <button style="padding: 8px 16px; background-color: #fc2779; color: white; border: none; border-radius: 5px; cursor: pointer;">Apply Now</button>
+            </div>
+            
+            <div style="margin-bottom: 15px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Customer Support Executive</h4>
+                <p style="margin-bottom: 10px; color: #666;">Location: Remote | Experience: 0-2 years</p>
+                <p style="margin-bottom: 10px;">Help customers with their queries, orders, and provide excellent support through various channels.</p>
+                <button style="padding: 8px 16px; background-color: #fc2779; color: white; border: none; border-radius: 5px; cursor: pointer;">Apply Now</button>
+            </div>
+            
+            <div style="margin-bottom: 15px; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                <h4 style="margin-bottom: 10px;">Marketing Intern</h4>
+                <p style="margin-bottom: 10px; color: #666;">Location: Mumbai | Duration: 3-6 months</p>
+                <p style="margin-bottom: 10px;">Join our marketing team and learn about digital marketing, social media, and brand management.</p>
+                <button style="padding: 8px 16px; background-color: #fc2779; color: white; border: none; border-radius: 5px; cursor: pointer;">Apply Now</button>
+            </div>
+            
+            <h3>Our Culture</h3>
+            <p style="margin-bottom: 20px; line-height: 1.6;">
+                We believe in fostering a culture of innovation, collaboration, and continuous learning. Our team members are encouraged to take ownership, think creatively, and contribute to our growth story.
+            </p>
+            
+            <h3>How to Apply</h3>
+            <p style="line-height: 1.6;">
+                Send your resume to careers@nykaa.com with the subject line "Application for [Position Name]". We'll review your application and get back to you if your profile matches our requirements.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Nykaa</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="help.html">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policy</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Nykaa Clone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
